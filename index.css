@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ebebeb;
+  padding: 20px;
+}
+
+h1{
+  text-align: center;
+  color: #121212;
+  padding-top: 50px;
+}
+
+h2 {
+  text-align: center;
+  color: #121212;
+  margin-bottom: 20px;
+}
+
+#data {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+#data input[type="text"],
+#data input[type="number"] {
+  padding: 10px;
+  font-size: 16px;
+  width: 180px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+#data input[type="text"]:focus,
+#data input[type="number"]:focus {
+  border-color: #55a5fb;
+  outline: none;
+}
+
+#data input[type="submit"] {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #121212;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#data input[type="submit"]:hover {
+  background-color: #333;
+}
+
+table {
+  width: 90%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  overflow-x: auto;
+}
+
+table thead {
+  background-color: #121212;
+  color: white;
+}
+
+table th, table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+table tbody tr:hover {
+  background-color: #f0f0f0;
+}
+
+table input[type="text"],
+table input[type="number"] {
+  width: 100px;
+  padding: 5px;
+  font-size: 14px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+
+button {
+  padding: 6px 12px;
+  margin: 2px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  transition: 0.2s ease;
+}
+
+/* Edit Button */
+button:nth-child(1) {
+  background-color: #ffc107;
+  color: #000;
+}
+
+button:nth-child(1):hover {
+  background-color: #f3c12c;
+}
+
+button:nth-child(2) {
+  background-color: #28a745;
+  color: white;
+}
+
+button:nth-child(2):hover {
+  background-color: #218838;
+}
+
+button:nth-child(3) {
+  background-color: #dc3545;
+  color: white;
+}
+
+button:nth-child(3):hover {
+  background-color: #c82333;
+}
+
+#total {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 20px;
+  color: #121212;
+}
+
+#heading .letter {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(100px);
+}
+
+@media (max-width: 768px) {
+  #data {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  table, thead, tbody, th, td, tr {
+    font-size: 14px;
+  }
+
+  table {
+    width: 100%;
+  }
+
+  table input {
+    width: 80px;
+  }
+}
+
